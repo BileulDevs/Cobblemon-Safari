@@ -442,7 +442,7 @@ public final class SafariBounties {
         return switch (bounty.kind()) {
             case TYPE -> {
                 for (ElementalType type : pokemon.getTypes()) {
-                    if (type.getName().equals(bounty.target())) {
+                    if (type.getName().toLowerCase().equals(bounty.target())) {
                         yield true;
                     }
                 }

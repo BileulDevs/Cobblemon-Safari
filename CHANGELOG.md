@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.2
+
+Server-side only: 1.5.0 and 1.5.1 clients keep working with a 1.5.2 server (same network protocol, `1.6.0`).
+
+### Fixed
+
+- **Type missions never moved**: a capture was compared to the mission's type with a case-sensitive match, and the two did not use the same case, so no Pokémon ever counted, whatever its types. The comparison now ignores the case. Nothing to change in the config; missions already drawn keep their kind and target, and start counting from the next catch.
+
 ## 1.5.1
 
 Server-side only: 1.5.0 clients keep working with a 1.5.1 server (same network protocol, `1.6.0`).
